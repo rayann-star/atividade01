@@ -1,0 +1,9 @@
+No branch master
+
+Ainda não há commits
+
+Arquivos não rastreados:
+  (use "git add <file>..." para incluir no que será confirmado)
+        respostas.txt
+
+nada adicionado ao commit, mas arquivos não rastreados presentes (use "git add" para rastrear)
