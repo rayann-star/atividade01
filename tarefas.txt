@@ -1,4 +1,3 @@
-conteudo:comprar pão
 estudar git
 fazer exercícios 
 ler documentação Versionamento
