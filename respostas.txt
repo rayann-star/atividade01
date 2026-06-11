@@ -9,3 +9,15 @@ Arquivos não rastreados:
 nada adicionado ao commit, mas arquivos não rastreados presentes (use "git add" para rastrear)
 
 f95490a (HEAD -> master) feat: cria arquivo README inicialEvidência
+diff --git a/tarefas.txt b/tarefas.txt
+index d66fcc3..8c286b6 100644
+--- a/tarefas.txt
++++ b/tarefas.txt
+@@ -1,3 +1,4 @@
+ conteudo:comprar pão
+ estudar git
+-fazer exercícios
+\ No newline at end of file
++fazer exercícios 
++ler documentação Versionamento
+\ No newline at end of file
