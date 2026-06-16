@@ -21,3 +21,6 @@ index d66fcc3..8c286b6 100644
 +fazer exercícios 
 +ler documentação Versionamento
 \ No newline at end of file
+no git log Exibe o histórico completo.
+ja no git log --oneline  Apresenta um resumo onde Cada commit ocupa exatamente uma linha.
+o comando git show Apresenta commit, meu nome,meu email e a data.

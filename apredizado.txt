@@ -1,0 +1,5 @@
+git init: cria um novo arquivo repositorio git em uma pasta, iniciando o controle de versão do projeto
+git add:adicions arquivos para seremsalvosno projeto commit 
+git commit:salva as alterações feitas no projeto
+git status:mostra quais arquivos foram modificados e o estado atual
+git show:exibe os detalhes de um commit , como autor, data,menssagem e alteraçõesrealizada nos arquivos
